@@ -20,9 +20,10 @@ kaplan-page.html
 Typed in code/common.py and the fitting scripts (no file needed), as printed in the paper:
   compute grows 5 times a year and researchers 2 times; sK 0.5, 0.75, 0.9; c 4, 6, 8; sigma 1.1.
 
-Kept in this repository because they are our numbers (written again by code/read_figure.py at each run):
+Not kept in this repository (written by code/read_figure.py at each run, and removed on 17 December 2026 because they
+also hold Kaplan's chart values, which are not ours to publish):
   figure1_points.csv: the 21 markers we read off Figure 1 (date, score, filled or hollow), with the matching row of
     Kaplan's chart data where there is one.
   aeci_points.csv: the dates of the 18 frontier points used in the fits, with Kaplan's rounded score for the 15 points
-    it shares and the figure's score for the other 3 (these scores are used only by the diagnostic run --scores mixed;
-    the central run takes all 18 scores from figure1_points.csv).
+    it shares and the figure's score for the other 3 (used only by the diagnostic run --scores mixed).
+  out/read_figure_log.txt: the run's log of the same matches.

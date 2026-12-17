@@ -94,5 +94,6 @@ minute). The switches of each script are in `improved/README.md`.
 `original/README.md`: what the authors published and where we searched. `improved/code/`: five scripts and a shared module (`common.py`).
 `improved/run_all.sh`: the chain. `improved/out/`: the fits (`constant_*.json`, `rising_tables_figure.json` and their
 logs), the 216 cases of the central run and of three diagnostic runs (`grid_*.csv`, `main_*.txt`), the checks, the
-choices and the search for the authors' files (`gate.txt`). `improved/inputs/`: the list of sources, the scores we read off
-Figure 1 (`figure1_points.csv`) and the 18 points with Kaplan's values where they exist (`aeci_points.csv`).
+choices and the search for the authors' files (`gate.txt`). `improved/inputs/`: the list of sources. The scores we read off
+Figure 1 (`figure1_points.csv`) and the 18 points with Kaplan's values (`aeci_points.csv`) are written there by a run and
+are not kept here, since they hold Kaplan's chart values.

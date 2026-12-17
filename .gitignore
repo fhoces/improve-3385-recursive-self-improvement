@@ -3,3 +3,6 @@
 *.zip
 improved/inputs/kaplan_aeci_chart_data.csv
 __pycache__/
+improved/inputs/figure1_points.csv
+improved/inputs/aeci_points.csv
+improved/out/read_figure_log.txt
