@@ -6,7 +6,7 @@
 | Authors | Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory, 2026 |
 | Version used | The Anthropic Institute Working Paper 2026-04, 10 December 2026 (https://www.anthropic.com/research/working-papers/2026-04) |
 | Census score before | 3 of 7: every step from the inputs to the 69 percent is described, but no code or data were published |
-| Census score after | 6 of 7, chosen by the implementer without the project lead, to confirm: code written by the census project from the paper, matches the main result (148 of 216 cases, 68.52 percent, against 69); marks "our code", "capability scores read off the authors' Figure 1, 15 checked against chart data posted by an Anthropic researcher who is not an author", "input growth and parameters taken as printed", "lambda grid and projection start ours" |
+| Census score after | 6 of 7, confirmed by the project lead on 17 December 2026: code written by the census project from the paper, matches the main result (148 of 216 cases, 68.52 percent, against 69); marks "our code", "capability scores read off the authors' Figure 1, 15 checked against chart data posted by an Anthropic researcher who is not an author", "input growth and parameters taken as printed", "lambda grid and projection start ours" |
 | Date | 16 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 8.80 dollars at list prices for the implementer (Opus 5.5: search, plan, code and checks); the coordinating agent's share (launch, rerun, filing) to be added |
@@ -66,9 +66,10 @@ of Figure 2 and counts those that reach 300 before 1 January 2029. `checks.py` w
 It does not start from raw public data: the AECI is computed by Anthropic from benchmark results that are not public,
 so the scores are read off the authors' figure. It does not build the uneven-progress panel of Figure 2, the pacing
 policies of Section 6 (Table 1 rows other than the baseline) or the resampling of Section 7, which needs Anthropic's
-1,000 resamples (not public). The level after the improvement is the implementer's reading, not yet confirmed by the
-project lead. A stricter reading, under which every input of the central run is a printed value (the scores read off a
-figure, input growth and parameters as printed), would give 4 or 5 of 7 instead of 6.
+1,000 resamples (not public). The project lead confirmed level 6 of 7 on 17 December 2026: the
+scores read off the authors' figure count as printed inputs, and the fits that drive every one of the 216 cases are
+computed here from those scores. Level 7 is out of reach for any rebuild: Models 2 to 7 in the authors' Figure 1 are
+Anthropic's internal models, dated by internal release, so their benchmark results are not public.
 
 ## 6. Choices the paper does not state
 All in `improved/out/choices.tsv`, each chosen without the project lead and to be confirmed. The ones that matter: the
