@@ -1,0 +1,5 @@
+*.pdf
+*.html
+*.zip
+improved/inputs/kaplan_aeci_chart_data.csv
+__pycache__/

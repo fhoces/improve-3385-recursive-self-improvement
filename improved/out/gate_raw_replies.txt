@@ -1,0 +1,17 @@
+OSF title search 'recursive self-improvement' 2026-12-16:
+ hits 4
+   Two-Page Form · The ARC Theory · Does Control Survive Recursive Self-Improvement? | 2026-08-17
+   Recursive Creation: can recursive self-improvement end in physical creation? | 2026-07-04
+   The Intelligence Explosion: Anatomy of Recursive Self-Improvement in Artificial Superintelligence (ASI). | 2026-11-10
+   The Intelligence Explosion: Anatomy of Recursive Self-Improvement in Artificial Superintelligence (ASI) | 2026-11-10
+OSF title search 'pace of AI progress':
+ hits 0
+Harvard Dataverse 'recursive self-improvement':
+ hits 0
+Harvard Dataverse 'AECI':
+ hits 38
+   Climate Vulnerability Assessment of the Espeletia Complex on Páramo Sky Islands in the Northern Andes | dataset
+   Hydrological modeling for multifunctional landscape planning in the Orinoquia region of Colombia | dataverse
+   Replication Data for: Divided Hearts: Politics, Gender and Contemporary Dating | dataset
+   Replication Data for: Generative AI and Labor Displacement in the Global South: Evidence from Philippine Business Process Outsourcing | dataset
+   HAP-AF Dataset: Multi-Actor Attribution For Conversational AI Platforms: ChatGPT, Claude, Gemini | dataset

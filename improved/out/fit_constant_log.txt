@@ -1,0 +1,19 @@
+G1 two lines: slopes 15.28 and 32.28 a year, break 2025-10-03, RMSE 1.363
+G2 exponential: a 0.479, RMSE 1.663
+G2 exponential before and after the break: a -0.131 (6 points) and -0.180 (12 points)
+G3 equation (10) free: a 0.566, b -0.0036, RMSE 1.662
+G4 2026 trend (32.3 a year) from the newest point: 255.5 at the end of 2028, 300 in May 2030
+G4 2026 trend (32.3 a year) from the two-line fit at the newest date: 253.8 at the end of 2028, 300 in Jun 2030
+Table D1: sK, lambda, a, b, RMSE, long run (from the newest point)
+  0.75 0.10  a 0.14  b 0.0140  RMSE 1.69  infinity in May 2028
+  0.75 0.25  a 0.35  b 0.0055  RMSE 1.67  infinity in Jul 2029
+  0.75 0.50  a 0.69  b -0.0086  RMSE 1.66  80 points a year
+  0.75 1.00  a 1.38  b -0.0363  RMSE 1.75  38 points a year
+  0.50 0.10  a 0.12  b 0.0149  RMSE 1.69  infinity in Apr 2028
+  0.50 0.25  a 0.29  b 0.0078  RMSE 1.67  infinity in Jan 2029
+  0.50 0.50  a 0.58  b -0.0040  RMSE 1.66  145 points a year
+  0.50 1.00  a 1.15  b -0.0272  RMSE 1.71  42 points a year
+  0.90 0.10  a 0.15  b 0.0134  RMSE 1.69  infinity in May 2028
+  0.90 0.25  a 0.38  b 0.0040  RMSE 1.67  infinity in Jan 2030
+  0.90 0.50  a 0.76  b -0.0114  RMSE 1.67  66 points a year
+  0.90 1.00  a 1.52  b -0.0417  RMSE 1.77  36 points a year

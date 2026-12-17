@@ -1,0 +1,100 @@
+Checks, row 3385, 2026-12-16. Each line: ours against the authors (printed value, place in the paper), then the verdict.
+Rule for table cells: a coefficient passes when it rounds to the printed digits; a date when it falls in the printed month;
+a settled slope when it rounds to the printed value or is within 1 percent. Central run: all 18 scores read off Figure 1.
+
+Input series
+P1 Figure 1 markers: 18 filled and 3 hollow (18 frontier points, Table D1 note; hollow points "not in the trend", Figure 1 note): pass
+P1 15 frontier and 2 hollow markers match a row of Kaplan (2026) chart data (within 2 days and 0.1 points); largest score gap 0.050 (Kaplan rounds to 0.1): pass
+
+Data gates
+G1 two lines: slopes 15.28 and 32.28 (15.3 and 32.3, Figure 1): pass
+G1 break date 2025-10-03 (3 October 2025, page 11): pass
+G1 RMSE 1.363 (1.36, page 11): pass
+G2 exponential slope: RMSE 1.663 (1.66, page 11): pass
+G2 average acceleration, read as a of the exponential fit: 0.479 (0.48, page 12): pass
+G2 acceleration before and after October 2025, read as exponential fits on each side: -0.13 and -0.18 (0.53 and 0.44, page 13): MISS, our reading of how these two were computed is not the authors'; off the chain of the main output (recorded, not pursued)
+G3 equation (10) free: a 0.566, b -0.0036, RMSE 1.662 (0.57; -0.004 in Figure 5; 1.66, page 11): pass
+G4 2026 trend (32.28 a year) from the two-line fit at the newest date: 253.8 at the end of 2028 and 300 in Jun 2030 (254 and June 2030, page 4): pass
+
+Table D1, constant elasticity (page 43): sK, lambda: b; RMSE; long run, ours (printed)
+  0.75, 0.10: 0.0140 (0.014); 1.69 (1.69); infinity in May 2028 (May 2028): pass
+  0.75, 0.25: 0.0055 (0.005); 1.67 (1.67); infinity in Jul 2029 (Jul 2029): pass
+  0.75, 0.50: -0.0086 (-0.009); 1.66 (1.66); 80 points a year (80): pass
+  0.75, 1.00: -0.0363 (-0.036); 1.75 (1.75); 38 points a year (38): pass
+  0.50, 0.10: 0.0149 (0.015); 1.69 (1.69); infinity in Apr 2028 (Apr 2028): pass
+  0.50, 0.25: 0.0078 (0.008); 1.67 (1.67); infinity in Jan 2029 (Jan 2029): pass
+  0.50, 0.50: -0.0040 (-0.004); 1.66 (1.66); 145 points a year (145): pass
+  0.50, 1.00: -0.0272 (-0.027); 1.71 (1.71); 42 points a year (42): pass
+  0.90, 0.10: 0.0134 (0.013); 1.69 (1.69); infinity in May 2028 (May 2028): pass
+  0.90, 0.25: 0.0040 (0.004); 1.67 (1.67); infinity in Jan 2030 (Jan 2030): pass
+  0.90, 0.50: -0.0114 (-0.011); 1.67 (1.67); 66 points a year (66): pass
+  0.90, 1.00: -0.0417 (-0.042); 1.77 (1.77); 36 points a year (36): pass
+  12 of 12 rows pass
+
+Tables D2 and D3, rising elasticity, sigma 1.1 (page 44): sK0, lambda, c: b0; RMSE; long run, ours (printed)
+  0.75, 0.10, 4: 0.0156 (0.016); 1.72 (1.72); infinity in Nov 2027 (Nov 2027): pass
+  0.75, 0.10, 6: 0.0148 (0.015); 1.70 (1.70); infinity in Jan 2028 (Jan 2028): pass
+  0.75, 0.10, 8: 0.0145 (0.015); 1.70 (1.70); infinity in Feb 2028 (Feb 2028): pass
+  0.75, 0.25, 4: 0.0095 (0.009); 1.74 (1.74); infinity in Oct 2027 (Oct 2027): pass
+  0.75, 0.25, 6: 0.0075 (0.007); 1.69 (1.69); infinity in Feb 2028 (Feb 2028): pass
+  0.75, 0.25, 8: 0.0067 (0.007); 1.68 (1.68); infinity in Jun 2028 (Jun 2028): pass
+  0.75, 0.50, 4: -0.0010 (-0.001); 1.76 (1.76); infinity in Aug 2027 (Aug 2027): pass
+  0.75, 0.50, 6: -0.0048 (-0.005); 1.69 (1.69); infinity in Apr 2028 (Apr 2028): pass
+  0.75, 0.50, 8: -0.0062 (-0.006); 1.67 (1.67); infinity in Dec 2028 (Dec 2028): pass
+  0.75, 1.00, 4: -0.0225 (-0.023); 1.82 (1.82); infinity in Jul 2027 (Jul 2027): pass
+  0.75, 1.00, 6: -0.0291 (-0.029); 1.68 (1.68); infinity in Jul 2028 (Jul 2028): pass
+  0.75, 1.00, 8: -0.0317 (-0.032); 1.68 (1.68); 3429 points a year (3435): pass
+  0.50, 0.10, 4: 0.0168 (0.017); 1.73 (1.73); infinity in Sep 2027 (Sep 2027): pass
+  0.50, 0.10, 6: 0.0159 (0.016); 1.71 (1.71); infinity in Dec 2027 (Dec 2027): pass
+  0.50, 0.10, 8: 0.0156 (0.016); 1.70 (1.70); infinity in Jan 2028 (Jan 2028): pass
+  0.50, 0.25, 4: 0.0123 (0.012); 1.77 (1.77); infinity in Jul 2027 (Jul 2027): pass
+  0.50, 0.25, 6: 0.0102 (0.01); 1.71 (1.71); infinity in Nov 2027 (Nov 2027): pass
+  0.50, 0.25, 8: 0.0094 (0.009); 1.70 (1.70); infinity in Jan 2028 (Jan 2028): pass
+  0.50, 0.50, 4: 0.0046 (0.005); 1.84 (1.84); infinity in May 2027 (May 2027): pass
+  0.50, 0.50, 6: 0.0006 (0.001); 1.71 (1.71); infinity in Sep 2027 (Sep 2027): pass
+  0.50, 0.50, 8: -0.0010 (-0.001); 1.69 (1.69); infinity in Feb 2028 (Feb 2028): pass
+  0.50, 1.00, 4: -0.0119 (-0.012); 2.02 (2.02); infinity in Mar 2027 (Mar 2027): pass
+  0.50, 1.00, 6: -0.0186 (-0.019); 1.72 (1.72); infinity in Aug 2027 (Aug 2027): pass
+  0.50, 1.00, 8: -0.0215 (-0.022); 1.68 (1.68); infinity in Feb 2028 (Feb 2028): pass
+  0.90, 0.10, 4: 0.0143 (0.014); 1.70 (1.70); infinity in Feb 2028 (Feb 2028): pass
+  0.90, 0.10, 6: 0.0139 (0.014); 1.69 (1.69); infinity in Apr 2028 (Apr 2028): pass
+  0.90, 0.10, 8: 0.0137 (0.014); 1.69 (1.69); infinity in Apr 2028 (Apr 2028): pass
+  0.90, 0.25, 4: 0.0062 (0.006); 1.69 (1.69); infinity in May 2028 (May 2028): pass
+  0.90, 0.25, 6: 0.0051 (0.005); 1.68 (1.68); infinity in Oct 2028 (Oct 2028): pass
+  0.90, 0.25, 8: 0.0047 (0.005); 1.67 (1.67); infinity in Jan 2029 (Jan 2029): pass
+  0.90, 0.50, 4: -0.0073 (-0.007); 1.68 (1.68); infinity in Jan 2029 (Jan 2029): pass
+  0.90, 0.50, 6: -0.0094 (-0.009); 1.67 (1.67); 740 points a year (740): pass
+  0.90, 0.50, 8: -0.0102 (-0.01); 1.66 (1.66); 205 points a year (205): pass
+  0.90, 1.00, 4: -0.0341 (-0.034); 1.68 (1.68); 178 points a year (178): pass
+  0.90, 1.00, 6: -0.0380 (-0.038); 1.70 (1.70); 75 points a year (75): pass
+  0.90, 1.00, 8: -0.0394 (-0.039); 1.73 (1.73); 60 points a year (60): pass
+  36 of 36 cells pass
+Elasticity path, sK0 0.75, lambda 0.25 (page 42): c = 4, 49.6 to 83.3 percent (50 to 83); c = 8, 61.2 to 79.7 percent (62 to 80): pass for c = 4; MISS (starts at 61, one point below 62) for c = 8
+Cases reaching infinity among the 36 (page 42: 30 of 36): 30; with beta negative, all at lambda 0.1 (6): 6: pass
+
+Main output (match rule fixed in the plan before the grid was counted)
+  Run: scores figure, start newest, lambda spacing ends
+  constant  at 300 by the end of 2028: 48 of 108 = 44.44 percent; median date of 300: Feb 2029
+  rising    at 300 by the end of 2028: 100 of 108 = 92.59 percent; median date of 300: Jan 2028
+  all 216   at 300 by the end of 2028: 148 of 216 = 68.52 percent; median date of 300: Jun 2028
+  rising cases that explode (lambda > beta): 88 of 108 = 81.5 percent
+  constant cases, dates of 300 from Jan 2028 to Jan 2030
+  rising cases, sK0 0.50, dates of 300 from Mar 2027 to Jan 2028
+  rising cases, sK0 0.75, dates of 300 from Jun 2027 to Sep 2028
+  rising cases, sK0 0.90, dates of 300 from Dec 2027 to Jun 2029
+Share of the 216 cases: 68.52 percent, 148 cases (69, abstract, page 5, Table 1): within 4 percent in levels (66.24 to 71.76): pass; rounds to the printed 69 (68.5 to 69.5): pass
+Part, constant cases: 44.44 percent (44, Figure 2): within 4 percent: pass; rounds to 44: pass
+Part, rising cases: 92.59 percent (94, Figure 2): within 4 percent: pass; rounds to 94: MISS
+Medians of the date of 300: constant Feb 2029, rising Jan 2028, all Jun 2028 (February 2029, January 2028, June 2028; Figure 2 and page 30): pass
+Rising cases that explode (lambda > beta): 88 of 108 = 81.48 percent (82, page 20; 82 percent of 108 can only be 89 cases): MISS
+Rising dates of 300: sK0 0.75 from Jun 2027 to Sep 2028 (June 2027 to September 2028); sK0 0.5 latest Jan 2028 (all by January 2028); sK0 0.9 latest Jun 2029 (all by June 2029) (page 17): pass
+Constant dates of 300: January 2028 to January 2030 on our grid (page 15: "from November 2027 to February 2030", over the band of Figure 6, which covers lambda from 0 and sK from 0.5 to 1, wider than the grid): not comparable, recorded
+Note on the grid: the printed 94 percent of 108 can only be 101 or 102 cases and the printed 82 percent only 89; the central grid (both ends) gives 100 and 88.
+The midpoint grid gives 48, 101, 149 and 89, which match the printed 44, 94, 69 and 82 to the digit. The central grid was frozen before counting and
+is kept; the verdict on the main output is the same under both. The midpoint reading now looks the likelier one: a point for the project lead.
+
+Diagnostics (not part of the verdict)
+  projection from the fitted path instead of the newest point: 147 of 216 = 68.06 percent (constant 47, rising 100 of 108)
+  Kaplan's rounded scores for the 15 matched points: 148 of 216 = 68.52 percent (constant 48, rising 100 of 108)
+  lambda values at the midpoints of equal cells instead of both ends: 149 of 216 = 68.98 percent (constant 48, rising 101 of 108)
+  borderline cases of the central run: one rising case (sK0 0.9, c 6, lambda 0.836) reaches 300 about 8 hours after the end of 2028; three constant cases fall within 6 days of it

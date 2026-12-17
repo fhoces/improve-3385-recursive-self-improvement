@@ -1,0 +1,28 @@
+Public inputs. Put them in improved/inputs/ under the names below before running (sh run_all.sh, from improved/).
+Both were fetched by a plain script request on 16 December 2026 (answer 200) and their sha256 checked.
+
+paper.pdf
+  The working paper. Download it from its page, https://www.anthropic.com/research/working-papers/2026-04
+  (the PDF itself: https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf),
+  and save it as improved/inputs/paper.pdf.
+  sha256 1794d91beb21ed2e81dcdef7569857fe9d92c4145114c751dc639c974b3ea7ad (1,083,556 bytes)
+  code/read_figure.py reads the 21 model markers of Figure 1 (page 2) from its vector drawings.
+  The page notes a version history: if a later version is posted, the hash will differ.
+
+kaplan-page.html
+  Kaplan (2026), "Measuring model capabilities for pacing the frontier", the page source:
+  https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+  Save it as improved/inputs/kaplan-page.html.
+  sha256 937d6db99d999679125e2a73e047a3cb704053671a532a65ffe565a4f763e9db (339,195 bytes, as of 16 December 2026)
+  The chart data of its Figure 2 sit in the page source; code/read_figure.py extracts the Anthropic rows to
+  inputs/kaplan_aeci_chart_data.csv (written at each run, not kept here). It is a live page and may change.
+
+Typed in code/common.py and the fitting scripts (no file needed), as printed in the paper:
+  compute grows 5 times a year and researchers 2 times; sK 0.5, 0.75, 0.9; c 4, 6, 8; sigma 1.1.
+
+Kept in this repository because they are our numbers (written again by code/read_figure.py at each run):
+  figure1_points.csv: the 21 markers we read off Figure 1 (date, score, filled or hollow), with the matching row of
+    Kaplan's chart data where there is one.
+  aeci_points.csv: the dates of the 18 frontier points used in the fits, with Kaplan's rounded score for the 15 points
+    it shares and the figure's score for the other 3 (these scores are used only by the diagnostic run --scores mixed;
+    the central run takes all 18 scores from figure1_points.csv).

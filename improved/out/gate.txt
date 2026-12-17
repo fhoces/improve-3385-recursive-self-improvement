@@ -1,0 +1,9 @@
+Gate, row 3385, 2026-12-16 (repeated briefly by the implementer; the rest was done by the coordinating agent and the reading)
+
+OSF, title "recursive self-improvement": 4 hits (Two-Page Form, ARC Theory; Recursive Creation; The Intelligence Explosion: Anatomy of RSI, twice), none by these authors.
+OSF, title "pace of AI progress": 0 hits.
+Harvard Dataverse, "recursive self-improvement": 0 hits.
+Harvard Dataverse, "AECI Anthropic": 38 loose hits, none this paper (top five unrelated).
+Earlier the same day (coordinating agent, reading): GitHub and Zenodo searches, web searches, the hosting page, the companion report, Chad Jones's, Christopher Tonetti's, Peter McCrory's and Benjamin Jones's pages, Johannes Hermle's page, Anton Korinek's research page: no code or data of the authors.
+Third party, not the authors' material, kept off the chain: github.com/ashishefe/lfe-pace-of-ai-progress and github.com/jhammant/singularity (both created 11 December 2026). Not opened.
+Result: no package of the authors.

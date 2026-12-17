@@ -1,0 +1,9 @@
+Run: scores figure, start fitted, lambda spacing ends
+constant  at 300 by the end of 2028: 47 of 108 = 43.52 percent; median date of 300: Feb 2029
+rising    at 300 by the end of 2028: 100 of 108 = 92.59 percent; median date of 300: Jan 2028
+all 216   at 300 by the end of 2028: 147 of 216 = 68.06 percent; median date of 300: Jun 2028
+rising cases that explode (lambda > beta): 88 of 108 = 81.5 percent
+constant cases, dates of 300 from Jan 2028 to Jan 2030
+rising cases, sK0 0.50, dates of 300 from Mar 2027 to Jan 2028
+rising cases, sK0 0.75, dates of 300 from Jun 2027 to Sep 2028
+rising cases, sK0 0.90, dates of 300 from Dec 2027 to Jun 2029
