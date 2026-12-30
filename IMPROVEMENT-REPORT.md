@@ -97,3 +97,7 @@ logs), the 216 cases of the central run and of three diagnostic runs (`grid_*.cs
 choices and the search for the authors' files (`gate.txt`). `improved/inputs/`: the list of sources. The scores we read off
 Figure 1 (`figure1_points.csv`) and the 18 points with Kaplan's values (`aeci_points.csv`) are written there by a run and
 are not kept here, since they hold Kaplan's chart values.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
