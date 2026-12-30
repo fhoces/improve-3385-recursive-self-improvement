@@ -5,8 +5,8 @@
 | Study | Recursive Self-Improvement and the Pace of AI Progress |
 | Authors | Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory, 2026 |
 | Version used | The Anthropic Institute Working Paper 2026-04, 10 December 2026 (https://www.anthropic.com/research/working-papers/2026-04) |
-| Census score before | 3 of 7: every step from the inputs to the 69 percent is described, but no code or data were published |
-| Census score after | 6 of 7, confirmed by the project lead on 17 December 2026: code written by the census project from the paper, matches the main result (148 of 216 cases, 68.52 percent, against 69); marks "our code", "capability scores read off the authors' Figure 1, 15 checked against chart data posted by an Anthropic researcher who is not an author", "input growth and parameters taken as printed", "lambda grid and projection start ours" |
+| Census score before | 2 of 6: every step from the inputs to the 69 percent is described, but no code or data were published |
+| Census score after | 5 of 6, confirmed by the project lead on 17 December 2026: code written by the census project from the paper, matches the main result (148 of 216 cases, 68.52 percent, against 69); marks "our code", "capability scores read off the authors' Figure 1, 15 checked against chart data posted by an Anthropic researcher who is not an author", "input growth and parameters taken as printed", "lambda grid and projection start ours" |
 | Date | 16 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 8.80 dollars at list prices for the implementer (Opus 5.5: search, plan, code and checks); the coordinating agent's share (launch, rerun, filing) to be added |
@@ -16,7 +16,7 @@ The paper fits a model in which AI helps do AI research to Anthropic's version o
 and simulates it over 216 combinations of parameter values. Its main output is the share of those cases in which the
 index, about 186 today, reaches 300 before 2029 with no pacing policy: 69 percent. The authors published no code and no
 data. This repository reads the 18 capability scores off the paper's own figure, fits the model as the paper describes
-it, and simulates the 216 cases: 148 of them reach 300 in time, 68.52 percent. The study moves from 3 to 6 of 7; the
+it, and simulates the 216 cases: 148 of them reach 300 in time, 68.52 percent. The study moves from 2 to 5 of 6; the
 level after was chosen by the implementer without the project lead and is to be confirmed.
 
 ## 2. What the authors published
@@ -66,9 +66,9 @@ of Figure 2 and counts those that reach 300 before 1 January 2029. `checks.py` w
 It does not start from raw public data: the AECI is computed by Anthropic from benchmark results that are not public,
 so the scores are read off the authors' figure. It does not build the uneven-progress panel of Figure 2, the pacing
 policies of Section 6 (Table 1 rows other than the baseline) or the resampling of Section 7, which needs Anthropic's
-1,000 resamples (not public). The project lead confirmed level 6 of 7 on 17 December 2026: the
+1,000 resamples (not public). The project lead confirmed level 5 of 6 on 17 December 2026: the
 scores read off the authors' figure count as printed inputs, and the fits that drive every one of the 216 cases are
-computed here from those scores. Level 7 is out of reach for any rebuild: Models 2 to 7 in the authors' Figure 1 are
+computed here from those scores. Level 6 is out of reach for any rebuild: Models 2 to 7 in the authors' Figure 1 are
 Anthropic's internal models, dated by internal release, so their benchmark results are not public.
 
 ## 6. Choices the paper does not state
